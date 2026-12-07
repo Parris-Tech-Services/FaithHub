@@ -25,6 +25,7 @@ jobs:
       - run: node scripts/appearance-browser.mjs
       - if: always()
         uses: actions/upload-artifact@v7
+          retention-days: 1
         with:
           name: appearance-qa-screenshots
           path: faithhub-*.png

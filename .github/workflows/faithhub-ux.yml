@@ -54,6 +54,7 @@ jobs:
       - name: Store the 390px mobile verification screenshot
         if: always()
         uses: actions/upload-artifact@v7
+          retention-days: 3
         with:
           name: faithhub-mobile-ux-390px
           path: test-results/faithhub-mobile-390.png
