@@ -26,6 +26,7 @@ jobs:
       - if: always()
         uses: actions/upload-artifact@v7
         with:
+          retention-days: 1
           name: appearance-qa-screenshots
           path: faithhub-*.png
           if-no-files-found: ignore

@@ -20,6 +20,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v7
         with:
+          retention-days: 3
           name: cornerstone-public-range-audit
           path: cornerstone-public-range-audit.json
           if-no-files-found: ignore
